@@ -1,0 +1,5 @@
+Crie um programa em JavaScript que receba uma string digitada pelo usuário e utilize uma expressão regular para verificar se o texto contém apenas números.
+
+- Solicite um texto ao usuário.
+- Verifique se todos os caracteres digitados são números.
+- Exiba uma mensagem informando se o texto contém somente números ou não.

@@ -1,0 +1,5 @@
+Crie um programa que solicite uma palavra ao usuário e verifique se ela contém somente letras do alfabeto, sem números ou caracteres especiais.
+
+- Solicite uma palavra.
+- Utilize uma RegEx para verificar se existem somente letras.
+- Exiba uma mensagem indicando se a palavra é válida.
