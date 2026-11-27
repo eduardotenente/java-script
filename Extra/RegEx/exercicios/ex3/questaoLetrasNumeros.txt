@@ -1,0 +1,6 @@
+Verificador de Letras e Números
+Crie um programa que solicite um nome de usuário e verifique se ele contém apenas letras e números.
+
+- Solicite um nome de usuário.
+- Verifique se o texto contém somente letras e números.
+- Caso existam espaços ou caracteres especiais, informe que o nome de usuário é inválido.
