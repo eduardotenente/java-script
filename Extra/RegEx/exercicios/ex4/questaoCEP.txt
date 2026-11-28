@@ -1,0 +1,5 @@
+Crie um programa que solicite ao usuário um CEP brasileiro e verifique se ele está no formato correto.
+
+- Solicite um CEP.
+- Verifique se o CEP possui 8 números, podendo estar no formato 12345678 ou 12345-678.
+- Exiba uma mensagem informando se o formato do CEP é válido.
